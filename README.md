@@ -1,10 +1,10 @@
-![MasterHead](https://github.com/ishitaR919/ishitaR919/b4e438d5998f20e5bf2b99de4cc70f7d169f6edc/wall.gif)
+![MasterHead](https://github.com/ishitaR919/ishitaR919/blob/main/wall.gif)
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Lilita+One&size=35&pause=1000&color=22CA0E&center=true&vCenter=true&random=false&width=650&height=80&lines=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87+(NAMASTE)%F0%9F%99%8F;I'm+Ishita+Rastogi+!;CS+Undergrad+%40+NIT+Rourkela;Ex-SWE+Intern+%40+Flipkart;Backend+%26+AI%2FML+Developer" alt="Typing SVG" />
   
   <br>
-  <img src="https://github.com/ishitaR919/ishitaR919/fce8fa3d3e6a465d6ad72d565c675f99119bcd3f/programmer.gif" height="250px" width="250px">
+  <img src="https://github.com/ishitaR919/ishitaR919/blob/main/programmer.gif" height="250px" width="250px">
   
   <p>
     <img src="https://komarev.com/ghpvc/?username=ishitaR919&label=Profile%20views&color=22CA0E&style=flat-square" alt="ishitaR919" />
@@ -25,6 +25,39 @@
 - 🎭 **Leadership:** Secretary at **SPIC MACAY, NITR Chapter**.
 - 💬 **Ask me about:** Backend Engineering, Full Stack Development, Machine Learning, DSA, OS, and DBMS.
 - 📫 **Contact:** [ishitarastogi226@gmail.com](mailto:ishitarastogi226@gmail.com)
+
+---
+
+### 🚀 Experience & Project Highlights
+
+<details>
+  <summary><b>💼 Software Engineer Intern @ Flipkart (May – July 2026)</b></summary>
+  <br>
+  <ul>
+    <li><b>AI Pipeline Optimization:</b> Replaced Varadhi queue publishing with direct fire-and-forget HTTP calls, cutting <b>10–30s</b> of retry delay and saving <b>15% compute</b>.</li>
+    <li><b>Request-Scoped Debug Dashboard:</b> Built an API & UI to inspect widget eligibility and cross-service payload deltas, reducing debugging time from <b>4+ hours to &lt;30 seconds</b>.</li>
+    <li><b>Live Config System:</b> Migrated hardcoded parameters to schema-validated configs across 3+ services with zero redeployment, lifting uptime to <b>99.9%</b>.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>💳 SecurePay — Distributed Ledger & Payment Engine</b></summary>
+  <br>
+  <ul>
+    <li><b>Idempotency Engine:</b> SHA-256 + Redis <code>SETNX</code> blocking duplicate requests in <b>&lt;5ms</b>.</li>
+    <li><b>Concurrency Safety:</b> <b>100% balance integrity</b> across 100+ concurrent threads using PostgreSQL <code>FOR UPDATE</code> locks and Java <code>BigDecimal</code> across 15+ currencies.</li>
+    <li><b>Protection & Deploys:</b> Redis sliding-window rate limiter (100 req/min/IP) and zero-downtime Flyway migrations.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🤖 Multi-Lingual Hateful Meme Detection</b></summary>
+  <br>
+  <ul>
+    <li><b>Multimodal Ensemble:</b> Achieved <b>87% accuracy</b> across 26,432+ memes in 5 languages combining NLP (BERT, XLM-R, MuRIL) and Vision (ResNet50, DenseNet121, ViT).</li>
+    <li><b>Pipeline:</b> Integrated OCR, DeepFace facial analysis, and BLIP Visual Bilingual Queries (VBQs).</li>
+  </ul>
+</details>
 
 ---
 
@@ -86,6 +119,15 @@
 
 ---
 
+### 🧠 LeetCode Stats
+<div align="center">
+  <a href="https://leetcode.com/u/Ishita919/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/Ishita919?theme=dark&font=Inter&ext=heatmap" alt="Ishita919 LeetCode Stats" />
+  </a>
+</div>
+
+---
+
 ### 🐍 Contribution Snake
 <div align="center">
   <picture>
@@ -93,4 +135,17 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ishitaR919/ishitaR919/output/github-contribution-grid-snake.svg">
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ishitaR919/ishitaR919/output/github-contribution-grid-snake.svg">
   </picture>
+</div>
+
+---
+
+### 💭 Random Dev Quote
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:FE428E,100:A9FEF7&height=100&section=footer" width="100%" />
 </div>
